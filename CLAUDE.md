@@ -2,24 +2,22 @@
 
 ## Project overview
 
-Personal portfolio website for Jeremias Erbs (badabam.de). Static site built with Parcel, PostHTML, and PostCSS.
+Personal website for Jeremias Erbs (badabam.de). Static one-page site built with Vite.
 
 ## Commands
 
-- `npm start` — Dev server (Parcel + Browser-sync)
-- `npm run build` — Production build to `docs/`
-- `npm test` — Lint JS with ESLint (`src/js/**/*.js`). Has pre-existing failures (formatting/comment style)
-- `npm run clear` — Remove `docs/`, `dist/`, `.cache`
+- `npm start`: dev server
+- `npm run build`: production build to `docs/` (served by GitHub Pages, commit it)
+- `npm run lint`: ESLint (flat config) + Prettier check
+- `npm run format`: Prettier write
 
 ## Architecture
 
-- **HTML**: Modular components in `src/html/`, composed via PostHTML `<module>` tags in `src/index.html`
-- **CSS**: PostCSS with nesting, imports, short syntax, autoprefixer, cssnano. Partials in `src/css/_*.css`, entry is `src/css/styles.css`
-- **JS**: ES modules in `src/js/`. AOS (animate on scroll) + custom color-change module
-- **Build output**: `docs/` directory (GitHub Pages)
+- **HTML**: everything in `src/index.html`
+- **CSS**: native CSS with nesting, partials in `src/css/_*.css`, entry `src/css/styles.css` (imported from JS)
+- **JS**: `src/js/main.js`, IntersectionObserver adds `.is-visible` to `[data-animate]` elements; `--delay` and `--duration` set per element
+- **Static files**: `public/` (CNAME, icons, manifest, service-worker kill switch `sw.js`)
 
 ## Code style
 
-- Prettier: no semicolons, single quotes, 2-space indent, ES5 trailing commas
-- ESLint: very strict ruleset (200+ rules). `prefer-const`, `no-var`, `camelcase`, ES6+ enforced
-- No semicolons anywhere
+- Prettier: no semicolons, single quotes, 2-space indent, print width 100

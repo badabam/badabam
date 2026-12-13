@@ -1,8 +1,6 @@
 :root {
   --text: #fdfdfd;
   --bg: #417a90;
-  --light-bg: rgba(255, 255, 255, 0.15);
+  --light-bg: rgb(255 255 255 / 15%);
   --accent: #ea8194;
-  --accent-text: #482020;
-  --update_speed: 0.5s;
 }

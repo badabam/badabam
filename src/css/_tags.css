@@ -2,13 +2,11 @@
   margin: 0;
 
   > * {
-    background-color: var(--text);
-    color: var(--bg);
-    transition: var(--update_speed) ease;
-    transition-property: background-color, color;
+    display: block;
     margin: 0 4px 16px;
     padding: 4px 10px;
-    display: block;
+    background-color: var(--text);
+    color: var(--bg);
 
     @media (min-width: 420px) {
       display: inline-block;
