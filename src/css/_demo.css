@@ -40,17 +40,30 @@ strong {
   margin: 0 0 16px;
 }
 
-.badge {
-  margin-left: 8px;
-  padding: 2px 8px;
-  background: var(--accent);
-  font-size: 0.6em;
-  font-style: normal;
-  vertical-align: middle;
-}
-
 .contact > p {
   margin: -20px 0 32px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 32px 0;
+  list-style: none;
+
+  li {
+    padding: 16px 20px;
+    background: var(--light-bg);
+    border-left: 3px solid var(--accent);
+    font-size: 0.8em;
+    line-height: 1.35;
+  }
+
+  strong {
+    display: block;
+    font-size: 1.8em;
+    font-weight: 100;
+  }
 }
 
 /* Placeholders that still need real content */
