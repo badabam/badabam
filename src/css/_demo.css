@@ -73,3 +73,51 @@ strong {
   background: rgb(255 215 106 / 25%);
   color: inherit;
 }
+
+.timeline {
+  margin: 40px 0;
+  padding: 0;
+  list-style: none;
+  border-left: 2px solid var(--accent);
+
+  li {
+    position: relative;
+    margin: 0 0 28px;
+    padding-left: 24px;
+    font-size: 0.85em;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0.55em;
+      left: -7px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+  }
+
+  span {
+    display: block;
+    font-size: 0.8em;
+    opacity: 0.75;
+  }
+}
+
+blockquote {
+  margin: 40px 0 0;
+  padding: 0;
+
+  p {
+    margin: 0 0 12px;
+    font-size: 1.2em;
+    font-style: italic;
+    font-weight: 500;
+  }
+
+  footer {
+    font-size: 0.75em;
+    opacity: 0.75;
+  }
+}
