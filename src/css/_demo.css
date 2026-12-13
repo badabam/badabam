@@ -1,0 +1,62 @@
+.lead {
+  font-size: 1.15em;
+}
+
+strong {
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-top: 32px;
+}
+
+.button {
+  padding: 8px 18px;
+  border: none;
+  background: var(--accent);
+  color: var(--text);
+  font-style: italic;
+  font-weight: 500;
+  box-shadow: 4px 4px 0 var(--text);
+}
+
+.english {
+  margin-top: 48px;
+  padding: 4px 24px;
+  border-left: 2px solid var(--accent);
+  background: var(--light-bg);
+  font-size: 0.85em;
+
+  h3 {
+    margin-top: 16px;
+  }
+}
+
+.services p {
+  margin: 0 0 16px;
+}
+
+.badge {
+  margin-left: 8px;
+  padding: 2px 8px;
+  background: var(--accent);
+  font-size: 0.6em;
+  font-style: normal;
+  vertical-align: middle;
+}
+
+.contact > p {
+  margin: -20px 0 32px;
+}
+
+/* Placeholders that still need real content */
+.todo {
+  outline: 2px dashed #ffd76a;
+  outline-offset: 2px;
+  background: rgb(255 215 106 / 25%);
+  color: inherit;
+}
