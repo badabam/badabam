@@ -1,8 +1,12 @@
 .header {
   padding: 0 10px;
 
-  h1 :first-child {
-    transition: border-color var(--update_speed) ease;
+  .header__name,
+  .header__role {
+    display: block;
+  }
+
+  .header__name {
     font-size: 2.8rem;
     font-weight: 100;
 
@@ -11,7 +15,7 @@
     }
   }
 
-  h1 :last-child {
+  .header__role {
     font-size: 1.3rem;
     font-weight: 500;
     letter-spacing: 1.2px;
@@ -23,7 +27,6 @@
   }
 
   img {
-    display: block;
     border-radius: 50%;
     margin: 0 auto;
 

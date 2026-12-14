@@ -1,30 +1,27 @@
 # Personal website of Jeremias Erbs
 
-## Used technology
-- parcel
-- posthtml
-- postcss
-- babel
-- nanocss
+Static one-page site, built with [Vite](https://vite.dev). Plain HTML, native CSS (with nesting) and a few lines of JavaScript.
 
+## Setup
 
-## Installation
+Requires Node 22 (see `.nvmrc`).
 
 ```shell
-$ npm install
+npm install
+npm start        # dev server with live reload
+npm run build    # production build into docs/
+npm run lint     # ESLint + Prettier check
 ```
 
-## Develop and run server
-```shell
-$ npm start
-```
+## Deploy
 
-## Deploy to Github Pages
-Build a new version of the `docs/` folder. Push to `master`
+GitHub Pages serves `docs/` from `master`. Run `npm run build`, commit `docs/` and push.
 
-```shell
-$ npm run deploy # Runs an sh script that builds, commits and pushes
-```
+## Structure
 
-## Anything else
-Look into the package.json
+- `src/index.html`: the whole page
+- `src/css/`: CSS partials, entry is `styles.css`
+- `src/js/main.js`: scroll-in animations and contact tabs
+- `public/`: copied as-is (CNAME, icons, manifest, `sw.js`)
+
+`public/sw.js` only exists to remove the service worker that older versions of the site installed. It can be deleted in a year or so.
