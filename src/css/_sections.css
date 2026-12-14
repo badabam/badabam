@@ -6,24 +6,6 @@ strong {
   font-weight: 500;
 }
 
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px 28px;
-  margin-top: 32px;
-}
-
-.button {
-  padding: 8px 18px;
-  border: none;
-  background: var(--accent);
-  color: var(--text);
-  font-style: italic;
-  font-weight: 500;
-  box-shadow: 4px 4px 0 var(--text);
-}
-
 .english {
   margin-top: 48px;
   padding: 4px 24px;
@@ -64,14 +46,6 @@ strong {
     font-size: 1.8em;
     font-weight: 100;
   }
-}
-
-/* Placeholders that still need real content */
-.todo {
-  outline: 2px dashed #ffd76a;
-  outline-offset: 2px;
-  background: rgb(255 215 106 / 25%);
-  color: inherit;
 }
 
 .timeline {
