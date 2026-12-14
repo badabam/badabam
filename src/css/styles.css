@@ -1,11 +1,8 @@
-@import './_colors.css';
-@import './_fonts.css';
+@import '@fontsource-variable/manrope';
+@import './_tokens.css';
 @import './_base.css';
 @import './_animations.css';
 @import './_utility.css';
-@import './_header.css';
-@import './_tags.css';
-@import './_links.css';
-@import './_services.css';
-@import './_contact.css';
+@import './_hero.css';
 @import './_sections.css';
+@import './_contact.css';

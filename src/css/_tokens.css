@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fbfaf7, #101014);
+  --surface: light-dark(#f0eefb, #1b1a26);
+  --ink: light-dark(#14131a, #f2f1f6);
+  --muted: light-dark(#5d5b6a, #a9a7b8);
+  --line: light-dark(#dedbe8, #2c2a3a);
+  --primary: #3b2fd9;
+  --primary-ink: #ffffff;
+  --accent: #ff6a3d;
+  --max: 1120px;
+  --gutter: clamp(20px, 5vw, 56px);
+  --font: 'Manrope Variable', 'Helvetica Neue', Arial, sans-serif;
+}

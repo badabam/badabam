@@ -1,48 +1,59 @@
 .contact {
-  position: relative;
+  margin-top: clamp(72px, 10vw, 128px);
+  background: var(--primary);
+  color: var(--primary-ink);
 
-  .contact-tabs {
-    display: grid;
-    grid-auto-flow: column;
-    gap: 1px;
+  .label {
+    color: inherit;
+    opacity: 0.85;
+  }
+}
+
+.contact__inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 112px) var(--gutter) 40px;
+}
+
+.contact__lead {
+  max-width: 18em;
+  margin: 20px 0 48px;
+  font-size: clamp(1.8rem, 1.2rem + 2.6vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.contact__list {
+  display: grid;
+  gap: 24px;
+
+  @media (min-width: 720px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  details {
-    text-align: center;
-
-    > summary {
-      padding: 10px 6px;
-      font-size: 0.8em;
-      background: var(--light-bg);
-      cursor: pointer;
-      list-style: none;
-
-      @media (min-width: 375px) {
-        font-size: 1em;
-      }
-
-      &::-webkit-details-marker {
-        display: none;
-      }
-    }
-
-    &[open] > summary {
-      border-radius: 2px 2px 0 0;
-      background: var(--text);
-      color: var(--bg);
-    }
-
-    &[open] > :not(summary) {
-      position: absolute;
-      top: 100%;
-      right: 0;
-      left: 0;
-      margin: -2px 0 0;
-      padding: 20px 14px;
-      border-radius: 2px;
-      background: var(--text);
-      color: var(--bg);
-      text-align: initial;
-    }
+  li {
+    padding-top: 16px;
+    border-top: 1px solid rgb(255 255 255 / 30%);
+    font-weight: 600;
   }
+
+  span {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.85rem;
+    opacity: 0.75;
+  }
+
+  a {
+    font-size: 1.15em;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+}
+
+.contact__legal {
+  margin: 64px 0 0;
+  font-size: 0.8rem;
+  opacity: 0.65;
 }

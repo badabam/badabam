@@ -16,12 +16,3 @@ const observer = new IntersectionObserver(
 )
 
 document.querySelectorAll('[data-animate]').forEach((el) => observer.observe(el))
-
-// Keep one contact tab open at all times
-document.querySelectorAll('.contact summary').forEach((summary) => {
-  summary.addEventListener('click', (event) => {
-    if (event.currentTarget.parentElement.open) {
-      event.preventDefault()
-    }
-  })
-})
