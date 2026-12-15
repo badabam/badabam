@@ -1,21 +1,21 @@
 .hero {
   position: relative;
   overflow: hidden;
-  background: var(--primary);
+  background: linear-gradient(170deg, #9a9dc8 0%, #5d5f9c 45%, var(--primary) 100%);
   color: var(--primary-ink);
 
   &::before {
     content: '';
     position: absolute;
-    right: -12vw;
-    bottom: -30vw;
+    top: -20vw;
+    left: -25vw;
     width: 70vw;
     height: 70vw;
     max-width: 900px;
     max-height: 900px;
     border-radius: 50%;
     background: radial-gradient(circle at 35% 35%, var(--accent), transparent 65%);
-    opacity: 0.55;
+    opacity: 0.45;
   }
 }
 
@@ -25,13 +25,13 @@
   gap: 40px;
   align-items: center;
   max-width: var(--max);
-  min-height: min(88svh, 860px);
   margin: 0 auto;
   padding: clamp(48px, 10vw, 120px) var(--gutter);
 
   @media (min-width: 860px) {
     grid-template-columns: 1.5fr 1fr;
     gap: 64px;
+    min-height: min(88svh, 860px);
   }
 }
 
