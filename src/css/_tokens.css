@@ -1,13 +1,13 @@
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fbfaf7, #101014);
-  --surface: light-dark(#f0eefb, #1b1a26);
-  --ink: light-dark(#14131a, #f2f1f6);
-  --muted: light-dark(#5d5b6a, #a9a7b8);
-  --line: light-dark(#dedbe8, #2c2a3a);
-  --primary: #3b2fd9;
+  --bg: light-dark(#fafaf8, #0f171e);
+  --surface: light-dark(#e9eef1, #1a2631);
+  --ink: light-dark(#14202a, #eef2f4);
+  --muted: light-dark(#56656f, #a3b1ba);
+  --line: light-dark(#d6dee3, #2a3a46);
+  --primary: #2d4b5e;
   --primary-ink: #ffffff;
-  --accent: #ff6a3d;
+  --accent: #f2709c;
   --max: 1120px;
   --gutter: clamp(20px, 5vw, 56px);
   --font: 'Manrope Variable', 'Helvetica Neue', Arial, sans-serif;
