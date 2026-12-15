@@ -115,7 +115,7 @@
   padding: clamp(48px, 7vw, 88px) var(--gutter);
 
   @media (min-width: 860px) {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   strong {
@@ -271,5 +271,31 @@
 
   li:first-child {
     color: var(--ink);
+  }
+}
+
+.highlights {
+  margin-top: 12px;
+
+  li {
+    position: relative;
+    padding: 0 0 10px 18px;
+    color: var(--muted);
+    font-size: 0.95em;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0.65em;
+      left: 0;
+      width: 8px;
+      height: 2px;
+      background: var(--accent);
+    }
+  }
+
+  strong {
+    color: var(--ink);
+    font-weight: 700;
   }
 }

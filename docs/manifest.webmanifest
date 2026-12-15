@@ -1,12 +1,12 @@
 {
-  "name": "Jeremias Erbs",
+  "name": "Jerry Erbs",
   "short_name": "badabam.de",
   "start_url": ".",
   "display": "standalone",
   "dir": "ltr",
   "lang": "de",
-  "background_color": "#3f3a4d",
-  "theme_color": "#3f3a4d",
+  "background_color": "#2e2f74",
+  "theme_color": "#2e2f74",
   "description": "Jeremias Erbs – Software Developer and UX Designer",
   "icons": [
     {
