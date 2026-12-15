@@ -9,7 +9,7 @@
 
   .js [data-animate='']:not(.is-visible) {
     opacity: 0;
-    transform: translateY(100px);
+    transform: translateY(32px);
   }
 
   .js [data-animate='fade']:not(.is-visible) {

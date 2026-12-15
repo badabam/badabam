@@ -8,7 +8,7 @@
       name="description"
       content="Jeremias Erbs: Leadership, Organisationsentwicklung und Change Management. Neun Jahre Aufbau und Führung der Lehre bei neue fische, 90+ Coaches, 4 Mio. € Budget, Fusion und KI-Transformation."
     />
-    <meta name="theme-color" content="#417a90" />
+    <meta name="theme-color" content="#2d4b5e" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" href="/img/icons/favicon-32x32.png" sizes="32x32" />
     <link rel="icon" type="image/png" href="/img/icons/favicon-196x196.png" sizes="196x196" />
@@ -18,79 +18,87 @@
   </head>
 
   <body>
-    <header class="header" data-animate="fade" style="--delay: 400ms; --duration: 600ms">
-      <h1>
-        <span class="header__name">Jeremias Erbs<span class="screenreader">: </span></span>
-        <hr data-animate="scale-x" style="--delay: 600ms; --duration: 800ms" />
-        <span class="header__role" data-animate style="--delay: 300ms; --duration: 900ms"
-          >Weiterbildung, die hält, was sie verspricht</span
-        >
-      </h1>
-      <picture>
-        <source srcset="./img/jeremias_erbs_profilbild.webp" type="image/webp" />
-        <img
-          data-animate="reveal"
-          style="--delay: 800ms; --duration: 1000ms"
-          src="./img/jeremias_erbs_profilbild.jpg"
-          alt="Porträt von Jeremias Erbs"
-          width="500"
-          height="500"
-        />
-      </picture>
+    <header class="hero">
+      <div class="hero__inner">
+        <div class="hero__text">
+          <h1 data-animate style="--delay: 150ms; --duration: 700ms">Jeremias Erbs</h1>
+          <p class="hero__sub" data-animate style="--delay: 350ms; --duration: 700ms">
+            Weiterbildung, die hält, was sie verspricht
+          </p>
+        </div>
+        <picture class="hero__portrait">
+          <source srcset="./img/jeremias_erbs_profilbild.webp" type="image/webp" />
+          <img
+            data-animate="reveal"
+            style="--delay: 300ms; --duration: 1000ms"
+            src="./img/jeremias_erbs_profilbild.jpg"
+            alt="Porträt von Jeremias Erbs"
+            width="500"
+            height="500"
+          />
+        </picture>
+      </div>
     </header>
 
     <main>
-      <article data-animate>
-        <h2>TL;DR</h2>
-        <p class="lead">
-          Ich baue Organisationen, in denen Menschen gut lernen und gut arbeiten. Neun Jahre lang
-          habe ich bei neue fische die Lehre aufgebaut und geführt, vom ersten Bootcamp bis zu über
-          90 Coaches und 4 Mio. € Budget.
-        </p>
-        <p>
-          Dabei habe ich Wachstum, eine Fusion und eine KI-Transformation geführt und die Kultur des
-          Unternehmens entscheidend mitgeprägt. Davor war ich 15 Jahre Entwickler und UX-Designer.
-        </p>
-        <p>
-          <a
-            href="https://www.linkedin.com/in/jeremias-erbs/"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Lerne mehr über mich auf LinkedIn</a
-          >
-        </p>
-        <aside class="english" lang="en">
-          <h3>In English</h3>
-          <p>
-            I build organizations where people learn and work well. For nine years I built and led
-            the teaching organization at neue fische and SPICED Academy, growing it from the first
-            bootcamp to more than 90 coaches and a EUR 4 million budget, through rapid growth, a
-            merger and an AI transformation. Before that, 15 years as a developer and UX designer.
+      <section class="section intro" aria-labelledby="tldr">
+        <h2 id="tldr" class="label">TL;DR</h2>
+        <div>
+          <p class="lead" data-animate>
+            Ich baue Organisationen, in denen Menschen gut lernen und gut arbeiten.
           </p>
-        </aside>
-      </article>
+          <p data-animate>
+            Neun Jahre lang habe ich bei neue fische die Lehre aufgebaut und geführt, vom ersten
+            Bootcamp bis zu über 90 Coaches und 4 Mio. € Budget.
+          </p>
+          <p data-animate>
+            Dabei habe ich Wachstum, eine Fusion und eine KI-Transformation geführt und die Kultur
+            des Unternehmens entscheidend mitgeprägt. Davor war ich 15 Jahre Entwickler und
+            UX-Designer.
+          </p>
+          <p data-animate>
+            <a
+              class="arrow"
+              href="https://www.linkedin.com/in/jeremias-erbs/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Lerne mehr über mich auf LinkedIn</a
+            >
+          </p>
+          <aside class="english" lang="en" data-animate>
+            <h3>In English</h3>
+            <p>
+              I build organizations where people learn and work well. For nine years I built and led
+              the teaching organization at neue fische and SPICED Academy, growing it from the first
+              bootcamp to more than 90 coaches and a EUR 4 million budget, through rapid growth, a
+              merger and an AI transformation. Before that, 15 years as a developer and UX designer.
+            </p>
+          </aside>
+        </div>
+      </section>
 
-      <section data-animate>
-        <h2>Kompetenzen</h2>
-        <ul class="tags">
-          <li class="special">Leadership</li>
-          <li class="special">Organisationsentwicklung</li>
-          <li class="special">Change Management</li>
-          <li class="special">Vertrauen &amp; Kultur</li>
+      <section class="section" aria-labelledby="kompetenzen">
+        <h2 id="kompetenzen" class="label">Kompetenzen</h2>
+        <ul class="chips" data-animate>
+          <li class="chip--strong">Leadership</li>
+          <li class="chip--strong">Organisationsentwicklung</li>
+          <li class="chip--strong">Change Management</li>
+          <li class="chip--strong">Vertrauen &amp; Kultur</li>
           <li>Digitalisierung &amp; KI-Transformation</li>
           <li>Produktmanagement</li>
           <li>Budget- &amp; Personalverantwortung</li>
           <li>Learning Design</li>
           <li>Software &amp; UX</li>
           <li>Humor</li>
-          <li class="special" data-animate>Kein Bullshit</li>
+          <li class="chip--accent">Kein Bullshit</li>
         </ul>
       </section>
 
-      <section class="links" data-animate>
-        <h2>Links</h2>
-        <p>
+      <section class="section" aria-labelledby="links">
+        <h2 id="links" class="label">Links</h2>
+        <p class="big-link" data-animate>
           <a
+            class="arrow"
             href="https://www.linkedin.com/in/jeremias-erbs/"
             target="_blank"
             rel="noopener noreferrer"
@@ -99,138 +107,177 @@
         </p>
       </section>
 
-      <article data-animate>
-        <h2>Werdegang</h2>
-        <picture data-animate>
-          <source srcset="./img/jeremias_erbs.webp" type="image/webp" />
-          <img
-            src="./img/jeremias_erbs.jpg"
-            alt="Jeremias Erbs bei einem Vortrag für neue fische"
-            width="793"
-            height="494"
-            loading="lazy"
-          />
-        </picture>
-        <ul class="facts">
-          <li><strong>4 Mio. €</strong> Personalbudget in eigener Verantwortung</li>
-          <li><strong>90+</strong> Coaches in sechs Fachbereichen, acht Führungskräfte direkt</li>
-          <li><strong>4.500+</strong> Absolvent:innen, über 95 % Abschlussquote</li>
-          <li><strong>25+</strong> Programme nach der KI-Transformation</li>
-        </ul>
-        <ol class="timeline">
-          <li>
-            <span>2024–2026</span>
-            <strong>Head of Teaching DACH</strong>, neue fische &amp; SPICED Academy. Verantwortung
-            für die gesamte Lehre, berichtend an den CEO. Umbau des Portfolios zu KI-zentrierten
-            Programmen, neue Führungsstruktur mit sechs Track Leads.
+      <section class="band" aria-label="Kennzahlen">
+        <ul class="stats">
+          <li data-animate>
+            <strong>4 Mio. €</strong>
+            <span>Personalbudget in eigener Verantwortung</span>
           </li>
-          <li>
-            <span>2022–2023</span>
-            <strong>Head of Software Development Bootcamps</strong>. Nach der Übernahme von SPICED
-            Academy zwei Teamkulturen, Lehrpläne und Materialien zu einer Organisation mit 48
-            Coaches zusammengeführt.
+          <li data-animate style="--delay: 100ms">
+            <strong>90+</strong>
+            <span>Coaches in sechs Fachbereichen, acht Führungskräfte direkt</span>
           </li>
-          <li>
-            <span>2020–2021</span>
-            <strong>Head of Product Development</strong>. Alle Kurse in der Pandemie auf Remote
-            umgestellt, Skalierungsmodell entwickelt.
+          <li data-animate style="--delay: 200ms">
+            <strong>4.500+</strong>
+            <span>Absolvent:innen, über 95 % Abschlussquote</span>
           </li>
-          <li>
-            <span>2017–2019</span>
-            <strong>Head of Curriculum, erster Coach</strong>. Didaktisches Konzept und erstes
-            Bootcamp entwickelt, das erste Team aufgebaut, von drei auf zehn Kohorten im Jahr.
+          <li data-animate style="--delay: 300ms">
+            <strong>25+</strong>
+            <span>Programme nach der KI-Transformation</span>
           </li>
-          <li>
-            <span>2005–2017</span>
-            <strong>Entwickler, UX-Designer, Teamleiter</strong>, unter anderem bei XING, Philipp
-            und Keuntje, SinnerSchrader und Libri.
-          </li>
-        </ol>
-        <p>
-          Was mir am wichtigsten war: eine Kultur, in der Menschen einander vertrauen. Die Teaching
-          DNA und das KI-Manifest von neue fische, die heute für alle Programme gelten, stammen von
-          mir.
-        </p>
-        <blockquote>
-          <p>
-            „Herr Erbs hat neuefische und SPICED Academy maßgeblich zu dem gemacht, was sie heute
-            sind.“
-          </p>
-          <footer>Arbeitszeugnis der neuefische GmbH, 2026</footer>
-        </blockquote>
-      </article>
-
-      <section class="services" id="leistungen" data-animate>
-        <h2>Leistungen</h2>
-        <h3 data-animate>Leadership &amp; Organisationsentwicklung</h3>
-        <p data-animate>Für Unternehmen, die wachsen, fusionieren oder sich neu aufstellen.</p>
-        <ul class="tags tags--light" data-animate>
-          <li>Führungsstrukturen &amp; Rollen</li>
-          <li>Teams durch Wachstum führen</li>
-          <li>Fusionen &amp; Restrukturierung</li>
-          <li>Interim-Leitung</li>
-        </ul>
-        <h3 data-animate>Change &amp; Transformation</h3>
-        <p data-animate>Veränderung, die Menschen mitnimmt, statt sie zu verlieren.</p>
-        <ul class="tags tags--light" data-animate>
-          <li>Change Management</li>
-          <li>Digitalisierung</li>
-          <li>KI in Organisationen</li>
-          <li>Kultur &amp; Vertrauen</li>
-        </ul>
-        <h3 data-animate>Learning &amp; Product</h3>
-        <p data-animate>Lernprodukte, die wirken und sich rechnen.</p>
-        <ul class="tags tags--light" data-animate>
-          <li>Produktmanagement</li>
-          <li>Learning Design</li>
-          <li>Curriculum-Entwicklung</li>
-          <li>Skalierbare Lehrmodelle</li>
         </ul>
       </section>
 
-      <section data-animate>
-        <h2>Referenzen</h2>
-        <p>Arbeitgeber und Kunden aus 20 Jahren.</p>
-        <ul class="tags tags--special">
-          <li>neue fische</li>
-          <li>SPICED Academy</li>
-          <li>XING</li>
-          <li>SAP</li>
-          <li>SinnerSchrader</li>
-          <li>Jung von Matt/next</li>
-          <li>Bauer Xcel Media</li>
-          <li>Arvato</li>
-          <li>Libri</li>
-          <li>Kolle Rebbe</li>
-          <li>Philipp und Keuntje</li>
-          <li>Rapp Germany</li>
-          <li>Coyo</li>
-          <li>La Red</li>
-          <li>Salon 91</li>
-        </ul>
+      <section class="section career" aria-labelledby="werdegang">
+        <h2 id="werdegang" class="label">Werdegang</h2>
+        <div>
+          <picture class="career__photo" data-animate>
+            <source srcset="./img/jeremias_erbs.webp" type="image/webp" />
+            <img
+              src="./img/jeremias_erbs.jpg"
+              alt="Jeremias Erbs bei einem Vortrag für neue fische"
+              width="793"
+              height="494"
+              loading="lazy"
+            />
+          </picture>
+          <ol class="timeline">
+            <li data-animate>
+              <span class="timeline__year">2024–2026</span>
+              <h3>Head of Teaching DACH</h3>
+              <p>
+                neue fische &amp; SPICED Academy. Verantwortung für die gesamte Lehre, berichtend an
+                den CEO. Umbau des Portfolios zu KI-zentrierten Programmen, neue Führungsstruktur
+                mit sechs Track Leads.
+              </p>
+            </li>
+            <li data-animate>
+              <span class="timeline__year">2022–2023</span>
+              <h3>Head of Software Development Bootcamps</h3>
+              <p>
+                Nach der Übernahme von SPICED Academy zwei Teamkulturen, Lehrpläne und Materialien
+                zu einer Organisation mit 48 Coaches zusammengeführt.
+              </p>
+            </li>
+            <li data-animate>
+              <span class="timeline__year">2020–2021</span>
+              <h3>Head of Product Development</h3>
+              <p>Alle Kurse in der Pandemie auf Remote umgestellt, Skalierungsmodell entwickelt.</p>
+            </li>
+            <li data-animate>
+              <span class="timeline__year">2017–2019</span>
+              <h3>Head of Curriculum, erster Coach</h3>
+              <p>
+                Didaktisches Konzept und erstes Bootcamp entwickelt, das erste Team aufgebaut, von
+                drei auf zehn Kohorten im Jahr.
+              </p>
+            </li>
+            <li data-animate>
+              <span class="timeline__year">2005–2017</span>
+              <h3>Entwickler, UX-Designer, Teamleiter</h3>
+              <p>Unter anderem bei XING, Philipp und Keuntje, SinnerSchrader und Libri.</p>
+            </li>
+          </ol>
+          <p data-animate>
+            Was mir am wichtigsten war: eine Kultur, in der Menschen einander vertrauen. Die
+            Teaching DNA und das KI-Manifest von neue fische, die heute für alle Programme gelten,
+            stammen von mir.
+          </p>
+          <blockquote class="quote" data-animate>
+            <p>
+              „Herr Erbs hat neuefische und SPICED Academy maßgeblich zu dem gemacht, was sie heute
+              sind.“
+            </p>
+            <footer>Arbeitszeugnis der neuefische GmbH, 2026</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section services" aria-labelledby="leistungen">
+        <h2 id="leistungen" class="label">Leistungen</h2>
+        <div class="cards">
+          <article class="card" data-animate>
+            <span class="card__num">01</span>
+            <h3>Leadership &amp; Organisations&shy;entwicklung</h3>
+            <p>Für Unternehmen, die wachsen, fusionieren oder sich neu aufstellen.</p>
+            <ul>
+              <li>Führungsstrukturen &amp; Rollen</li>
+              <li>Teams durch Wachstum führen</li>
+              <li>Fusionen &amp; Restrukturierung</li>
+              <li>Interim-Leitung</li>
+            </ul>
+          </article>
+          <article class="card" data-animate style="--delay: 100ms">
+            <span class="card__num">02</span>
+            <h3>Change &amp; Transformation</h3>
+            <p>Veränderung, die Menschen mitnimmt, statt sie zu verlieren.</p>
+            <ul>
+              <li>Change Management</li>
+              <li>Digitalisierung</li>
+              <li>KI in Organisationen</li>
+              <li>Kultur &amp; Vertrauen</li>
+            </ul>
+          </article>
+          <article class="card" data-animate style="--delay: 200ms">
+            <span class="card__num">03</span>
+            <h3>Learning &amp; Product</h3>
+            <p>Lernprodukte, die wirken und sich rechnen.</p>
+            <ul>
+              <li>Produktmanagement</li>
+              <li>Learning Design</li>
+              <li>Curriculum-Entwicklung</li>
+              <li>Skalierbare Lehrmodelle</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="referenzen">
+        <h2 id="referenzen" class="label">Referenzen</h2>
+        <div>
+          <p>Arbeitgeber und Kunden aus 20 Jahren.</p>
+          <ul class="logos" data-animate>
+            <li>neue fische</li>
+            <li>SPICED Academy</li>
+            <li>XING</li>
+            <li>SAP</li>
+            <li>SinnerSchrader</li>
+            <li>Jung von Matt/next</li>
+            <li>Bauer Xcel Media</li>
+            <li>Arvato</li>
+            <li>Libri</li>
+            <li>Kolle Rebbe</li>
+            <li>Philipp und Keuntje</li>
+            <li>Rapp Germany</li>
+            <li>Coyo</li>
+            <li>La Red</li>
+            <li>Salon 91</li>
+          </ul>
+        </div>
       </section>
     </main>
 
-    <footer class="contact" data-animate>
-      <h2>Kontakt</h2>
-      <p>Du willst dein Team oder deine Organisation durch Veränderung führen? Lass uns reden.</p>
-      <div class="contact-tabs">
-        <details name="contact" open>
-          <summary>E-Mail</summary>
-          <a href="mailto:jerry@badabam.de">jerry@badabam.de</a>
-        </details>
-        <details name="contact">
-          <summary>Mobil</summary>
-          <a href="tel:+4915123421980">0151 23421980</a>
-        </details>
-        <details name="contact">
-          <summary>Post</summary>
-          <p>Auf dem Meere 33, 21335 Lüneburg</p>
-        </details>
-        <details name="contact">
-          <summary>Steuern</summary>
-          <p>St.-Nr. 33/111/17087, USt-IdNr. DE307429808</p>
-        </details>
+    <footer class="contact">
+      <div class="contact__inner">
+        <h2 class="label">Kontakt</h2>
+        <p class="contact__lead" data-animate>
+          Du willst dein Team oder deine Organisation durch Veränderung führen? Lass uns reden.
+        </p>
+        <ul class="contact__list">
+          <li>
+            <span>E-Mail</span>
+            <a href="mailto:jerry@badabam.de">jerry@badabam.de</a>
+          </li>
+          <li>
+            <span>Mobil</span>
+            <a href="tel:+4915123421980">0151 23421980</a>
+          </li>
+          <li>
+            <span>Post</span>
+            Auf dem Meere 33, 21335 Lüneburg
+          </li>
+        </ul>
+        <p class="contact__legal">St.-Nr. 33/111/17087 · USt-IdNr. DE307429808</p>
       </div>
     </footer>
   </body>

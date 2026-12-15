@@ -14,7 +14,7 @@ Personal website for Jeremias Erbs (badabam.de). Static one-page site built with
 ## Architecture
 
 - **HTML**: everything in `src/index.html`
-- **CSS**: native CSS with nesting, partials in `src/css/_*.css`, entry `src/css/styles.css` (imported from JS)
+- **CSS**: native CSS with nesting, design tokens (colors, light/dark) in `src/css/_tokens.css`, partials in `src/css/_*.css`, entry `src/css/styles.css` (imported from JS). Font: Manrope via `@fontsource-variable/manrope` (self-hosted, no Google requests)
 - **JS**: `src/js/main.js`, IntersectionObserver adds `.is-visible` to `[data-animate]` elements; `--delay` and `--duration` set per element
 - **Static files**: `public/` (CNAME, icons, manifest, service-worker kill switch `sw.js`)
 
