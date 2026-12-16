@@ -47,7 +47,10 @@ if (slots.length && !reduceMotion) {
     index += 1
     slot.append(tag)
     const room = Math.max(0, slot.clientWidth - tag.offsetWidth - 80)
-    tag.style.left = `${visible.length > 1 ? Math.random() * room : 0}px`
+    // Desktop: random spot in the text column. Mobile: centred on the screen
+    // (minus half the slow glide, so it sits in the middle while visible)
+    const centre = (slot.clientWidth - tag.offsetWidth) / 2 - 5
+    tag.style.left = `${visible.length > 1 ? Math.random() * room : centre}px`
     // Only one tag at a time: the next one starts after this one is gone
     tag.addEventListener('animationend', (event) => {
       if (event.animationName !== 'hero-tag-mask') return
