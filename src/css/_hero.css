@@ -53,13 +53,22 @@
   text-wrap: balance;
 }
 
-.hero__portrait {
+.hero__media {
+  display: grid;
+  justify-items: center;
   justify-self: center;
-  width: min(72vw, 380px);
   order: -1;
+  width: 100%;
 
   @media (min-width: 860px) {
     order: 0;
+  }
+}
+
+.hero__portrait {
+  width: min(72vw, 380px);
+
+  @media (min-width: 860px) {
     width: 100%;
     max-width: 420px;
   }
@@ -144,6 +153,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   margin-top: 28px;
 }
