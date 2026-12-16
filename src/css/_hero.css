@@ -53,22 +53,25 @@
   text-wrap: balance;
 }
 
+/* Mobile: photo on top, links below the text (centred). Desktop: links under the photo */
 .hero__media {
-  display: grid;
-  justify-items: center;
-  justify-self: center;
-  order: -1;
-  width: 100%;
+  display: contents;
 
   @media (min-width: 860px) {
-    order: 0;
+    display: grid;
+    justify-items: center;
+    justify-self: center;
+    width: 100%;
   }
 }
 
 .hero__portrait {
+  justify-self: center;
+  order: -1;
   width: min(72vw, 380px);
 
   @media (min-width: 860px) {
+    order: 0;
     width: 100%;
     max-width: 420px;
   }
@@ -155,7 +158,10 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin-top: 28px;
+
+  @media (min-width: 860px) {
+    margin-top: 28px;
+  }
 }
 
 .social {
