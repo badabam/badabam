@@ -81,7 +81,7 @@
   li {
     padding: 8px 16px;
     border: 1.5px solid var(--line);
-    border-radius: 999px;
+    border-radius: 8px;
     font-weight: 600;
     font-size: 0.95em;
   }
