@@ -41,10 +41,12 @@ if (slots.length && !reduceMotion) {
     const tag = document.createElement('span')
     tag.className = 'hero__tag'
     if (index % 3 === 1) tag.classList.add('is-accent')
-    tag.textContent = topics[index % topics.length]
+    const label = document.createElement('span')
+    label.textContent = topics[index % topics.length]
+    tag.append(label)
     index += 1
     slot.append(tag)
-    const room = Math.max(0, slot.clientWidth - tag.offsetWidth * 1.2)
+    const room = Math.max(0, slot.clientWidth - tag.offsetWidth - 80)
     tag.style.left = `${visible.length > 1 ? Math.random() * room : 0}px`
     tag.addEventListener('animationend', () => tag.remove())
   }
