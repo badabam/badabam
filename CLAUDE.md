@@ -2,7 +2,7 @@
 
 ## Project overview
 
-Personal website for Jeremias Erbs (badabam.de). Static one-page site built with Vite.
+Personal website for Jeremias Erbs (jerryerbs.de, badabam.de redirects here). Static one-page site built with Vite.
 
 ## Commands
 
