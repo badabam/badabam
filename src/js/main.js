@@ -44,9 +44,9 @@ if (slots.length && !reduceMotion) {
     const tag = document.createElement('span')
     tag.className = 'hero__tag'
     tag.textContent = topics[index % topics.length]
-    // Right after load the first four flash by quickly, then the normal pace
-    const burst = index < 4
-    if (burst) tag.style.setProperty('--tag-duration', '0.5s')
+    // Right after load all topics run through once quickly, then again from the start at normal pace
+    const burst = index < topics.length
+    if (burst) tag.style.setProperty('--tag-duration', '0.75s')
     index += 1
     slot.append(tag)
     const room = Math.max(0, slot.clientWidth - tag.offsetWidth - 80)
