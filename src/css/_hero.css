@@ -71,3 +71,78 @@
     box-shadow: 0 0 0 10px rgb(255 255 255 / 12%);
   }
 }
+
+.hero {
+  --tag-shift: 32px;
+  --tag-drift: 10px;
+  --tag-duration: 3.6s;
+}
+
+.hero__slot {
+  position: relative;
+  height: 2.4rem;
+  pointer-events: none;
+}
+
+.hero__slot--top {
+  display: none;
+  margin-bottom: 16px;
+
+  @media (min-width: 860px) {
+    display: block;
+  }
+}
+
+.hero__slot--bottom {
+  margin-top: 20px;
+}
+
+/* A tag is revealed and hidden by a horizontal mask, never scaled */
+.hero__tag {
+  position: absolute;
+  top: 0;
+  padding: 0.3em 0.75em;
+  border-radius: 8px;
+  background: var(--primary-ink);
+  color: var(--primary);
+  font-size: clamp(0.85rem, 0.78rem + 0.3vw, 1.05rem);
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  animation:
+    hero-tag-move var(--tag-duration) forwards,
+    hero-tag-mask var(--tag-duration) forwards;
+}
+
+@keyframes hero-tag-move {
+  0% {
+    transform: translateX(calc(var(--tag-shift) * -1));
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  20% {
+    transform: translateX(0);
+    animation-timing-function: linear;
+  }
+  78% {
+    transform: translateX(var(--tag-drift));
+    animation-timing-function: cubic-bezier(0.7, 0, 0.84, 0);
+  }
+  100% {
+    transform: translateX(calc(var(--tag-drift) + var(--tag-shift)));
+  }
+}
+
+@keyframes hero-tag-mask {
+  0% {
+    clip-path: inset(0 50% 0 50% round 8px);
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  20%,
+  78% {
+    clip-path: inset(0 0 0 0 round 8px);
+    animation-timing-function: cubic-bezier(0.7, 0, 0.84, 0);
+  }
+  100% {
+    clip-path: inset(0 50% 0 50% round 8px);
+  }
+}
