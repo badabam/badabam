@@ -112,24 +112,6 @@
   animation:
     hero-tag-move var(--tag-duration) forwards,
     hero-tag-mask var(--tag-duration) forwards;
-
-  &.is-accent {
-    background: var(--accent);
-  }
-
-  span {
-    display: block;
-  }
-}
-
-.hero[data-tag-style='wipe'] .hero__tag {
-  animation-name: hero-tag-move, hero-tag-wipe;
-}
-
-.hero[data-tag-style='fade'] .hero__tag {
-  span {
-    animation: hero-tag-text var(--tag-duration) forwards;
-  }
 }
 
 @keyframes hero-tag-move {
@@ -162,35 +144,5 @@
   }
   100% {
     clip-path: inset(0 50% 0 50% round 8px);
-  }
-}
-
-@keyframes hero-tag-wipe {
-  0% {
-    clip-path: inset(0 100% 0 0 round 8px);
-    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  20%,
-  78% {
-    clip-path: inset(0 0 0 0 round 8px);
-    animation-timing-function: cubic-bezier(0.7, 0, 0.84, 0);
-  }
-  100% {
-    clip-path: inset(0 0 0 100% round 8px);
-  }
-}
-
-@keyframes hero-tag-text {
-  0%,
-  8% {
-    opacity: 0;
-  }
-  22%,
-  74% {
-    opacity: 1;
-  }
-  90%,
-  100% {
-    opacity: 0;
   }
 }
