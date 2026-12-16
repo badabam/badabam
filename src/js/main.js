@@ -35,7 +35,10 @@ if (slots.length && !reduceMotion) {
   let index = 0
 
   const spawn = () => {
-    if (document.hidden) return
+    if (document.hidden) {
+      setTimeout(spawn, 1000)
+      return
+    }
     const visible = slots.filter((slot) => slot.offsetParent !== null)
     const slot = visible[index % visible.length]
     const tag = document.createElement('span')
@@ -45,13 +48,13 @@ if (slots.length && !reduceMotion) {
     slot.append(tag)
     const room = Math.max(0, slot.clientWidth - tag.offsetWidth - 80)
     tag.style.left = `${visible.length > 1 ? Math.random() * room : 0}px`
-    tag.addEventListener('animationend', () => tag.remove())
+    // Only one tag at a time: the next one starts after this one is gone
+    tag.addEventListener('animationend', (event) => {
+      if (event.animationName !== 'hero-tag-mask') return
+      tag.remove()
+      setTimeout(spawn, 250)
+    })
   }
 
-  const loop = () => {
-    spawn()
-    const duration = parseFloat(getComputedStyle(slots[0]).getPropertyValue('--tag-duration'))
-    setTimeout(loop, (duration || 3.6) * 650)
-  }
-  setTimeout(loop, 1200)
+  setTimeout(spawn, 1200)
 }

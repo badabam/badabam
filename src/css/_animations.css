@@ -28,7 +28,7 @@
     clip-path: circle(50% at center);
 
     &:not(.is-visible) {
-      clip-path: circle(0% at 110px 95px);
+      clip-path: circle(0% at center);
     }
   }
 }
