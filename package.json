@@ -28,5 +28,8 @@
     "globals": "^17.15.0",
     "prettier": "^3.10.2",
     "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@fontsource/patrick-hand": "^5.3.1"
   }
 }

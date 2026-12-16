@@ -138,3 +138,91 @@
     clip-path: inset(0 50% 0 50% round 8px);
   }
 }
+
+/* Social links: from serious (square) to playful (scribbled) */
+.hero__social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 18px;
+  margin-top: 28px;
+}
+
+.social {
+  position: relative;
+  display: inline-block;
+  padding: 8px 16px;
+  border: 2px solid var(--primary-ink);
+  color: var(--primary-ink);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform 0.2s;
+
+  &:hover,
+  &:focus-visible {
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+  }
+}
+
+.social--yt {
+  border-radius: 12px;
+}
+
+.social--ig {
+  --tilt: rotate(-4deg);
+  border-radius: 5px;
+  transform: var(--tilt);
+
+  &:hover,
+  &:focus-visible {
+    transform: var(--tilt) translateY(-2px);
+  }
+}
+
+.social--tt {
+  border: 0;
+  padding: 8px 18px;
+  font-family: 'Patrick Hand', 'Manrope Variable', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1;
+
+  svg {
+    position: absolute;
+    inset: -1px;
+    width: calc(100% + 2px);
+    height: calc(100% + 2px);
+    overflow: visible;
+    transform: rotate(3deg);
+    pointer-events: none;
+  }
+
+  path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__social {
+    gap: 10px;
+  }
+
+  .social {
+    padding: 6px 9px;
+    font-size: 0.85rem;
+  }
+
+  .social--tt {
+    padding: 6px 11px;
+    font-size: 1.05rem;
+  }
+}
