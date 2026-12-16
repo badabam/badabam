@@ -44,6 +44,9 @@ if (slots.length && !reduceMotion) {
     const tag = document.createElement('span')
     tag.className = 'hero__tag'
     tag.textContent = topics[index % topics.length]
+    // Right after load the first four flash by quickly, then the normal pace
+    const burst = index < 4
+    if (burst) tag.style.setProperty('--tag-duration', '0.5s')
     index += 1
     slot.append(tag)
     const room = Math.max(0, slot.clientWidth - tag.offsetWidth - 80)
@@ -55,9 +58,9 @@ if (slots.length && !reduceMotion) {
     tag.addEventListener('animationend', (event) => {
       if (event.animationName !== 'hero-tag-mask') return
       tag.remove()
-      setTimeout(spawn, 250)
+      setTimeout(spawn, burst ? 0 : 250)
     })
   }
 
-  setTimeout(spawn, 1200)
+  setTimeout(spawn, 900)
 }
