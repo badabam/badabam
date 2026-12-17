@@ -23,10 +23,11 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 
 if (slots.length && !reduceMotion) {
   const topics = [
-    'AZAV-Weiterbildungen',
-    'Digitalisierung',
     'Organisationsentwicklung',
+    'Change Management',
+    'Digitalisierung',
     'Trust',
+    'AZAV-Weiterbildungen',
     'Bildungsgutschein',
     'Bildungsträger',
     'Engineering',
