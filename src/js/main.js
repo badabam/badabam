@@ -39,6 +39,8 @@ if (slots.length && !reduceMotion) {
       setTimeout(spawn, 1000)
       return
     }
+    // Stop after the quick run and two slow runs, so nothing moves forever
+    if (index >= topics.length * 3) return
     const visible = slots.filter((slot) => slot.offsetParent !== null)
     const slot = visible[index % visible.length]
     const tag = document.createElement('span')

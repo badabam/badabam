@@ -157,7 +157,11 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 6px;
+
+  @media (min-width: 860px) {
+    gap: 10px;
+  }
 
   @media (min-width: 860px) {
     margin-top: 28px;
@@ -177,6 +181,11 @@
   transition:
     opacity 0.2s,
     border-color 0.2s;
+
+  /* Mobile: bigger tap targets (about 44px high), same look */
+  @media (max-width: 859px) {
+    padding: 12px 9px;
+  }
 
   &:hover,
   &:focus-visible {

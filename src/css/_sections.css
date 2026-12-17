@@ -299,3 +299,52 @@
     opacity: 0.8;
   }
 }
+
+/* Collapsible list of earlier positions */
+.more {
+  margin-top: 8px;
+
+  summary {
+    display: inline-block;
+    padding: 6px 0;
+    color: var(--ink);
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: ' ↓';
+    }
+
+    &:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+  }
+
+  &[open] summary::after {
+    content: ' ↑';
+  }
+}
+
+/* Print and PDF: show everything, including parts not yet scrolled into view */
+@media print {
+  .js [data-animate] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+
+  .hero__slot {
+    display: none !important;
+  }
+}
