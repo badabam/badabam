@@ -26,12 +26,11 @@ if (slots.length && !reduceMotion) {
     'Organisationsentwicklung',
     'Change Management',
     'Digitalisierung',
-    'Trust',
-    'AZAV-Weiterbildungen',
-    'Bildungsgutschein',
-    'Bildungsträger',
-    'Engineering',
-    'Product Design',
+    'Trust & Culture',
+    'Product Engineering',
+    'Weiterbildungen',
+    'Learning Design',
+    'Adult Education',
   ]
   let index = 0
 
