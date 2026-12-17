@@ -87,8 +87,8 @@
   }
 
   .chip--strong {
-    border-color: var(--primary);
-    background: var(--primary);
+    border-color: var(--block);
+    background: var(--block);
     color: var(--primary-ink);
     font-size: 1.1em;
   }
@@ -282,7 +282,7 @@
   margin: 0;
   padding: clamp(24px, 4vw, 40px);
   border-radius: 16px;
-  background: var(--primary);
+  background: var(--block);
   color: var(--primary-ink);
   display: grid;
   gap: 16px;

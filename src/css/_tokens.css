@@ -7,6 +7,8 @@
   --line: light-dark(#d9dbee, #2c2f5c);
   --primary: #2e2f74;
   --primary-ink: #ffffff;
+  /* Indigo blocks (quotes, strong chips): a little lighter in dark mode so they stand out */
+  --block: light-dark(#2e2f74, #4446a0);
   --accent: #ec85a8;
   /* Pink for small text on the page background (contrast >= 4.5:1) */
   --accent-ink: light-dark(#b83e70, #ec85a8);
