@@ -120,7 +120,8 @@
 
   strong {
     display: block;
-    color: var(--accent);
+    /* band is dark in light mode and light in dark mode */
+    color: light-dark(var(--accent), #b83e70);
     font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem);
     font-weight: 800;
     line-height: 1;
@@ -179,7 +180,7 @@
 .timeline__year {
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .cards {
@@ -197,14 +198,6 @@
   padding: 28px;
   border: 1.5px solid var(--line);
   border-radius: 16px;
-  transition:
-    border-color 0.2s ease,
-    translate 0.2s ease;
-
-  &:hover {
-    border-color: var(--primary);
-    translate: 0 -4px;
-  }
 
   h3 {
     margin: 16px 0 12px;
@@ -233,7 +226,7 @@
 .card__num {
   font-size: 0.85rem;
   font-weight: 800;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .logos {

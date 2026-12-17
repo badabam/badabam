@@ -8,6 +8,8 @@
   --primary: #2e2f74;
   --primary-ink: #ffffff;
   --accent: #ec85a8;
+  /* Pink for small text on the page background (contrast >= 4.5:1) */
+  --accent-ink: light-dark(#b83e70, #ec85a8);
   --max: 1120px;
   --gutter: clamp(20px, 5vw, 56px);
   --font: 'Manrope Variable', 'Helvetica Neue', Arial, sans-serif;

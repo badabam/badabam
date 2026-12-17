@@ -189,3 +189,20 @@
     outline-offset: 3px;
   }
 }
+
+/* Contact link below the social links */
+.hero__mail {
+  margin: -20px 0 0;
+  justify-self: center;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  @media (min-width: 860px) {
+    margin-top: 20px;
+  }
+
+  a {
+    font-weight: 700;
+  }
+}
