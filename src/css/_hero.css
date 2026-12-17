@@ -157,7 +157,11 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 6px;
+
+  @media (min-width: 860px) {
+    gap: 10px;
+  }
 
   @media (min-width: 860px) {
     margin-top: 28px;
@@ -178,6 +182,11 @@
     opacity 0.2s,
     border-color 0.2s;
 
+  /* Mobile: bigger tap targets (about 44px high), same look */
+  @media (max-width: 859px) {
+    padding: 12px 9px;
+  }
+
   &:hover,
   &:focus-visible {
     opacity: 1;
@@ -187,5 +196,22 @@
   &:focus-visible {
     outline: 3px solid var(--accent);
     outline-offset: 3px;
+  }
+}
+
+/* Contact link below the social links */
+.hero__mail {
+  margin: -20px 0 0;
+  justify-self: center;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  @media (min-width: 860px) {
+    margin-top: 20px;
+  }
+
+  a {
+    font-weight: 700;
   }
 }
