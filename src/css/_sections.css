@@ -73,33 +73,6 @@
   }
 }
 
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-
-  li {
-    padding: 8px 16px;
-    border: 1.5px solid var(--line);
-    border-radius: 8px;
-    font-weight: 600;
-    font-size: 0.95em;
-  }
-
-  .chip--strong {
-    border-color: var(--block);
-    background: var(--block);
-    color: var(--primary-ink);
-    font-size: 1.1em;
-  }
-
-  .chip--accent {
-    border-color: var(--accent);
-    background: var(--accent);
-    color: #2a0a1c;
-  }
-}
-
 .band {
   margin-top: clamp(56px, 9vw, 112px);
   background: var(--ink);

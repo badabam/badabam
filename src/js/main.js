@@ -23,14 +23,14 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 
 if (slots.length && !reduceMotion) {
   const topics = [
-    'AZAV-Weiterbildungen',
+    'Organisationen entwickeln',
+    'Change & Transformation',
     'Digitalisierung',
-    'Organisationsentwicklung',
-    'Trust',
-    'Bildungsgutschein',
-    'Bildungsträger',
-    'Engineering',
-    'Product Design',
+    'Trust & Culture',
+    'Product Engineering',
+    'Weiterbildungen',
+    'Learning Design',
+    'Adult Education',
   ]
   let index = 0
 
