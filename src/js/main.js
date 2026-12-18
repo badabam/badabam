@@ -23,8 +23,8 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 
 if (slots.length && !reduceMotion) {
   const topics = [
-    'Organisationsentwicklung',
-    'Change Management',
+    'Organisationen entwickeln',
+    'Change & Transformation',
     'Digitalisierung',
     'Trust & Culture',
     'Product Engineering',
