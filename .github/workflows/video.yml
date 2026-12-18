@@ -1,0 +1,38 @@
+# Daily check for a new YouTube video (no Shorts). Shows or hides the
+# "Neu auf YouTube" section and publishes the site if anything changed.
+# Run it by hand: GitHub > Actions > "Neues Video prüfen" > Run workflow.
+name: Neues Video prüfen
+
+on:
+  schedule:
+    - cron: '0 5 * * *' # every day, 6:00 in Berlin (winter time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: video
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: node scripts/update-video.mjs
+      - run: npm run build
+      - name: Commit and publish if something changed
+        run: |
+          git add -A src/data public/video docs
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Video-Abschnitt aktualisiert"
+          git push
