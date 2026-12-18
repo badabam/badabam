@@ -17,8 +17,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -27,7 +27,7 @@ jobs:
       - run: npm run build
       - name: Commit and publish if something changed
         run: |
-          git add -A src/data public/video docs
+          git add -A src/data public docs
           if git diff --cached --quiet; then
             echo "Nothing changed"
             exit 0
