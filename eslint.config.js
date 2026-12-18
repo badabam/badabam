@@ -15,4 +15,8 @@ export default [
       camelcase: 'error',
     },
   },
+  {
+    files: ['scripts/**', 'vite.config.js'],
+    languageOptions: { globals: globals.node },
+  },
 ]
