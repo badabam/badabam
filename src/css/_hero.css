@@ -215,3 +215,13 @@
     font-weight: 700;
   }
 }
+
+/* One sentence on what Jerry does, below the subtitle */
+.hero__claim {
+  max-width: 24em;
+  margin: 16px 0 0;
+  font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.4;
+  opacity: 0.9;
+}
