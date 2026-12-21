@@ -8,6 +8,11 @@
   @media (min-width: 860px) {
     grid-template-columns: 200px 1fr;
   }
+
+  /* boxes inside switch columns by the width they really have */
+  > div {
+    container-type: inline-size;
+  }
 }
 
 .label {
@@ -159,13 +164,14 @@
 .cards {
   display: grid;
   gap: 16px;
-
-  @media (min-width: 720px) {
+  /* three columns only when the content column is wide enough, never 2 + 1 */
+  @container (min-width: 46rem) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 .card {
+  hyphens: auto;
   display: flex;
   flex-direction: column;
   padding: 28px;
@@ -320,11 +326,12 @@
 
 /* Problem: three short examples */
 .examples {
+  hyphens: auto;
   display: grid;
   gap: 16px;
   margin-top: 32px;
-
-  @media (min-width: 720px) {
+  /* three columns only when the content column is wide enough, never 2 + 1 */
+  @container (min-width: 46rem) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
@@ -390,12 +397,13 @@
 
 /* Impact: before, in between, after */
 .steps {
+  hyphens: auto;
   display: grid;
   gap: 16px;
   margin: 32px 0;
   counter-reset: step;
-
-  @media (min-width: 720px) {
+  /* three columns only when the content column is wide enough, never 2 + 1 */
+  @container (min-width: 46rem) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
