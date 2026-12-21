@@ -70,6 +70,8 @@ export default defineConfig({
         main: resolve(import.meta.dirname, 'src/index.html'),
         impressum: resolve(import.meta.dirname, 'src/impressum/index.html'),
         datenschutz: resolve(import.meta.dirname, 'src/datenschutz/index.html'),
+        ueberMich: resolve(import.meta.dirname, 'src/ueber-mich/index.html'),
+        kontakt: resolve(import.meta.dirname, 'src/kontakt/index.html'),
       },
     },
   },
