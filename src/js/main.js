@@ -17,20 +17,20 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll('[data-animate]').forEach((el) => observer.observe(el))
 
-// Hero: topic tags are unmasked one at a time, above the name or below the subtitle
+// Hero: topic tags are unmasked one at a time, above the name or below the claim
 const slots = [...document.querySelectorAll('.hero__slot')]
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 if (slots.length && !reduceMotion) {
   const topics = [
-    'Organisationen entwickeln',
-    'Change & Transformation',
-    'Digitalisierung',
-    'Trust & Culture',
-    'Product Engineering',
-    'Weiterbildungen',
     'Learning Design',
-    'Adult Education',
+    'Transfer in den Alltag',
+    'Wirkung messen',
+    'Software-Einführung',
+    'Führungskräfte',
+    'Pflichtschulungen',
+    'Onboarding',
+    'KI-Kompetenz',
   ]
   let index = 0
 

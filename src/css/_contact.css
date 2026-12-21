@@ -17,7 +17,7 @@
 
 .contact__lead {
   max-width: 18em;
-  margin: 20px 0 48px;
+  margin: 20px 0 20px;
   font-size: clamp(1.8rem, 1.2rem + 2.6vw, 3.4rem);
   font-weight: 800;
   line-height: 1.08;
@@ -56,4 +56,11 @@
   margin: 64px 0 0;
   font-size: 0.8rem;
   opacity: 0.65;
+}
+
+.contact__text {
+  max-width: 34em;
+  margin-bottom: 48px;
+  font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
+  opacity: 0.9;
 }
