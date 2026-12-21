@@ -36,30 +36,11 @@
 }
 
 .hero h1 {
-  max-width: 14em;
-  font-size: clamp(2.2rem, 1.4rem + 3.6vw, 4.4rem);
+  font-size: clamp(3rem, 1.6rem + 6vw, 6.4rem);
   font-weight: 800;
-  line-height: 1.05;
+  line-height: 1.02;
   letter-spacing: -0.035em;
   text-wrap: balance;
-}
-
-/* Field of work, small line above the headline */
-.hero__kicker {
-  margin: 0 0 16px;
-  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.3rem);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-
-  &::before {
-    content: '';
-    display: inline-block;
-    width: 18px;
-    height: 3px;
-    margin-right: 10px;
-    vertical-align: middle;
-    background: var(--accent);
-  }
 }
 
 /* Contact as a text link, no button */

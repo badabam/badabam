@@ -64,9 +64,3 @@
   font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
   opacity: 0.9;
 }
-
-/* Kontakt page: the contact block fills the page */
-.contact--page {
-  margin-top: 0;
-  min-height: calc(100svh - 68px);
-}

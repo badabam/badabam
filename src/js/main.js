@@ -17,7 +17,7 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll('[data-animate]').forEach((el) => observer.observe(el))
 
-// Hero: topic tags are unmasked one at a time, above the kicker or below the claim
+// Hero: topic tags are unmasked one at a time, above the name or below the claim
 const slots = [...document.querySelectorAll('.hero__slot')]
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
